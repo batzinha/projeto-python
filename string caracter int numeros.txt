@@ -1,0 +1,11 @@
+string- caracter
+int- numeros inteiros
+float - numeros com virgula
+boolean - verdadeiro/falso
+
+variavel - espaço para guardar algo
+constante - algo que permaneçe intacto
+
+operadores aritmeticos= +-*/
+operadores relacionados = != >< >= <=
+operadores logicos = se, senao, se, if, else, hlif
